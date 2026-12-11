@@ -1,0 +1,18 @@
+{
+  "id": "./",
+  "name": "올해의 트리",
+  "short_name": "올해의 트리",
+  "description": "올해 사진을 고르면 한 장씩 크리스마스 트리에 걸려요.",
+  "lang": "ko",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0d1f1b",
+  "theme_color": "#0d1f1b",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
