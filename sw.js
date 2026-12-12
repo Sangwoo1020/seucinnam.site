@@ -1,5 +1,5 @@
 // 인터넷이 없어도 열리게. 화면은 늘 새것을 먼저 받고, 못 받을 때만 담아 둔 것을 쓴다
-const APP = 'afterimage-f18332f2bf', FONTS = 'afterimage-fonts';
+const APP = 'afterimage-beb12f22c8', FONTS = 'afterimage-fonts';
 const SHELL = ['./', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png', 'icon-maskable-512.png', 'apple-touch-icon.png'];
 
 self.addEventListener('install', (e) => e.waitUntil(caches.open(APP).then((c) => c.addAll(SHELL)).then(() => self.skipWaiting())));
