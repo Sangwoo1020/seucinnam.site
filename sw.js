@@ -1,17 +1,18 @@
 // 인터넷이 없어도 열리게. 화면은 늘 새것을 먼저 받고, 못 받을 때만 담아 둔 것을 쓴다
-const APP = 'tree-app-d93bfbb682', FONTS = 'tree-fonts';
+const APP = 'afterimage-f18332f2bf', FONTS = 'afterimage-fonts';
 const SHELL = ['./', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png', 'icon-maskable-512.png', 'apple-touch-icon.png'];
 
 self.addEventListener('install', (e) => e.waitUntil(caches.open(APP).then((c) => c.addAll(SHELL)).then(() => self.skipWaiting())));
 self.addEventListener('activate', (e) => e.waitUntil((async () => {
-  for (const k of await caches.keys()) if (k.startsWith('tree-app-') && k !== APP) await caches.delete(k);
+  // 지난 판 화면을 지운다. 같은 주소에 먼저 올라가 있던 올해의 트리(tree-…)가 담아 둔 것도
+  for (const k of await caches.keys()) if ((k.startsWith('afterimage-') && k !== APP && k !== FONTS) || k.startsWith('tree-')) await caches.delete(k);
   await self.clients.claim();
 })()));
 
 self.addEventListener('fetch', (e) => {
   const r = e.request, u = new URL(r.url);
   if (r.method !== 'GET' || r.headers.has('range')) return;
-  if (u.hostname === 'fonts.googleapis.com' || u.hostname === 'fonts.gstatic.com') {
+  if (u.hostname === 'fonts.googleapis.com' || u.hostname === 'fonts.gstatic.com' || u.hostname === 'cdn.jsdelivr.net') {
     e.respondWith(caches.open(FONTS).then(async (c) => {
       const hit = await c.match(r.url);
       if (hit) return hit;

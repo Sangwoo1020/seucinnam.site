@@ -398,3 +398,12 @@ Exhibit B - "Incompatible With Secondary Licenses" Notice
 
   This Source Code Form is "Incompatible With Secondary Licenses", as
   defined by the Mozilla Public License, v. 2.0.
+
+
+# heic-to (HEIC 사진을 열 때만 cdn.jsdelivr.net 에서 받아 쓴다, 묶지 않음)
+
+LGPL-3.0 · libheif LGPL-3.0 https://github.com/hoppergee/heic-to
+
+# 나눔명조 일부 글자 (사진을 올려 주세요)
+
+Copyright (c) 2010, NHN Corporation. SIL Open Font License 1.1 https://openfontlicense.org
