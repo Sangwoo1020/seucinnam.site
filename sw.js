@@ -1,5 +1,5 @@
 // 인터넷이 없어도 열리게. 화면은 늘 새것을 먼저 받고, 못 받을 때만 담아 둔 것을 쓴다
-const APP = 'afterimage-33912fa296', FONTS = 'afterimage-fonts';
+const APP = 'afterimage-62a3cfa507', FONTS = 'afterimage-fonts';
 const SHELL = ['./', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png', 'icon-maskable-512.png', 'apple-touch-icon.png'];
 
 // 새 판을 담을 때는 브라우저 캐시(GitHub Pages 10분)를 건너뛰고 서버에서 새로 받는다 — 안 그러면 예전 아이콘이 남는다
